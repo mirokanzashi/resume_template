@@ -1,6 +1,6 @@
-
 /**
- * 職務経歴書のサンプルデータおよび編集用テンプレートです。
+ * 自分の職務経歴を記述するファイルです。
+ * cv.md.tsファイルを作成して、変数名をcvExampleMarkdown→cvMarkdownにします。
  */
 export const cvExampleMarkdown = `
 # 職務経歴書

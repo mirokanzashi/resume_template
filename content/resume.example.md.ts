@@ -6,6 +6,7 @@
  * 1. このファイルを直接編集するか、内容をコピーして新しいデータを作成してください。
  * 2. 氏名・カナ・英語はヘッダーに自動抽出されるため、リスト内からは自動で除外されます。
  * 3. GitHub等で管理する場合、個人情報を含むファイルは .gitignore に追加することを推奨します。
+ * 4. resume.md.tsファイルを作成して、変数名をresumeExampleMarkdown→resumeMarkdownにします。
  */
 export const resumeExampleMarkdown = `
 # 履歴書
