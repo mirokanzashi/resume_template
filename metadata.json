@@ -1,0 +1,5 @@
+{
+  "name": "CV Template",
+  "description": "A high-quality, A4-printable resume (履歴書) and curriculum vitae (職歴書) generator designed for engineers. It supports Markdown and is built for easy customization through code.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineer Resume & CV Template</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+            html, body {
+                width: 210mm;
+                height: auto !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                background-color: white !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                overflow: hidden !important; /* スクロールバーを印刷させない */
+            }
+            .no-print {
+                display: none !important;
+            }
+            .a4-page {
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                width: 210mm !important;
+                height: auto !important;
+                min-height: 0 !important; /* 空白ページ防止の要 */
+                border: none !important;
+                overflow: visible !important;
+                display: block !important;
+            }
+            
+            /* 履歴書(ResumeView)のサイドバー固定 */
+            .resume-layout .resume-sidebar {
+                position: fixed !important;
+                top: 0;
+                left: 0;
+                width: 32%;
+                height: 100% !important;
+                z-index: 20;
+                break-inside: avoid !important;
+            }
+            
+            .resume-layout .resume-main {
+                margin-left: 32% !important;
+                width: 68% !important;
+                position: relative;
+                z-index: 5;
+            }
+
+            /* 各ページの上部余白を確保するためのtheadハック */
+            .print-header-spacer {
+                display: table-header-group !important;
+            }
+            .print-header-spacer-cell {
+                height: 10mm !important; 
+            }
+
+            /* 履歴書のメインセクション（### 資格 など）を途中で改ページさせない */
+            .resume-layout .block-section {
+                break-inside: avoid !important;
+                page-break-inside: avoid !important;
+                display: block;
+                margin-bottom: 2rem;
+            }
+            
+            /* 職務経歴書のプロジェクトブロックも同様に制御 */
+            .cv-layout .project-block {
+                break-inside: avoid !important;
+                page-break-inside: avoid !important;
+                display: block;
+                margin-bottom: 2rem;
+            }
+
+            /* 見出しの直後で改ページさせない */
+            h2, h3, h4, .section-title {
+                break-after: avoid !important;
+                page-break-after: avoid !important;
+            }
+
+            /* コンテナのスクロールバーを隠す */
+            main {
+                overflow: visible !important;
+            }
+        }
+        
+        /* 画面上での表示調整 */
+        .print-header-spacer {
+            display: none;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', 'Roboto', sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 10mm auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+            box-sizing: border-box;
+        }
+        
+        .print-table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
